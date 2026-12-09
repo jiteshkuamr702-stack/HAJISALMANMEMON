@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Haji Salman Memon | Stock Market</title>
+<title>Haji Salman Memon | HSM Trading</title>
 
 <style>
 * {
@@ -14,260 +13,240 @@
 }
 
 body {
+  background: #071a15;
+  color: #ffffff;
   font-family: Arial, sans-serif;
-  background: linear-gradient(135deg,#07111f,#142b46);
-  color: white;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
+  line-height: 1.6;
 }
 
 .container {
-  width: 100%;
-  max-width: 500px;
-  background: #101e31;
-  border: 1px solid #34465c;
-  border-radius: 22px;
-  padding: 30px 22px;
-  text-align: center;
-  box-shadow: 0 15px 45px #0008;
+  width: 90%;
+  max-width: 950px;
+  margin: auto;
 }
 
-.tag {
-  color: #ffc64d;
+header {
+  text-align: center;
+  padding: 25px;
+  color: #d8b66a;
+  font-size: 25px;
   font-weight: bold;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 15px;
 }
 
 .profile {
-  width: 145px;
-  height: 145px;
+  width: 110px;
+  height: 110px;
   border-radius: 50%;
-  border: 4px solid #f6b93b;
-  object-fit: cover;
-  margin: 22px auto;
-  display: block;
-  background: #263b55;
-}
-
-.upload {
-  display: inline-block;
-  padding: 10px 15px;
-  border: 1px solid #f6b93b;
-  border-radius: 9px;
-  cursor: pointer;
-  color: #ffc64d;
-}
-
-#photoInput {
-  display: none;
+  border: 3px solid #d8b66a;
+  margin: auto auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+  color: #d8b66a;
 }
 
 h1 {
-  font-size: 29px;
-  margin: 20px 0 10px;
+  font-size: 38px;
+  margin-bottom: 15px;
 }
 
-.subtitle {
-  color: #b6c5d8;
-  margin-bottom: 24px;
+.urdu {
+  color: #d8b66a;
+  font-size: 22px;
+  margin: 15px;
+  direction: rtl;
 }
 
-.join {
-  display: block;
-  padding: 16px;
-  background: #19c58c;
-  color: #071b17;
-  font-weight: bold;
-  font-size: 17px;
+.intro {
+  color: #b8c8bf;
+  max-width: 650px;
+  margin: 15px auto 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d8b66a;
+  color: #071a15;
+  padding: 13px 25px;
+  border-radius: 30px;
   text-decoration: none;
-  border-radius: 12px;
-  margin-bottom: 22px;
+  font-weight: bold;
 }
 
-.join:hover {
-  background: #43e5ae;
+section {
+  padding: 35px 0;
 }
 
-.features {
-  list-style: none;
-  text-align: left;
+.section-title {
+  text-align: center;
+  margin-bottom: 25px;
 }
 
-.features li {
-  background: #1b2c42;
-  padding: 14px;
-  border-radius: 9px;
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: #102720;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #ffffff20;
+}
+
+.card h3 {
+  color: #d8b66a;
   margin: 10px 0;
-  color: #e5edf7;
 }
 
-.features span {
-  color: #ffc64d;
-  margin-right: 8px;
+.card p {
+  color: #b8c8bf;
+  font-size: 14px;
+}
+
+.community {
+  text-align: center;
+  background: #102720;
+  padding: 35px 20px;
+  border-radius: 18px;
+  margin: 30px 0;
+}
+
+.community p {
+  color: #b8c8bf;
+  margin: 15px 0 25px;
 }
 
 .disclaimer {
-  color: #91a2b8;
+  color: #9eafa5;
   font-size: 12px;
-  margin-top: 20px;
+  padding: 20px 0;
+  border-top: 1px solid #ffffff20;
 }
 
-.stats {
-  display: flex;
-  justify-content: space-around;
-  margin-top: 22px;
-  border-top: 1px solid #34465c;
-  padding-top: 18px;
-  font-size: 11px;
-  color: #aebbd0;
+footer {
+  text-align: center;
+  color: #9eafa5;
+  padding: 20px;
+  font-size: 12px;
 }
 
-.stats strong {
-  display: block;
-  font-size: 17px;
-  color: white;
-  margin-bottom: 5px;
+@media(max-width:650px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 29px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<header>
+HSM TRADING
+</header>
 
-  <div class="tag">📈 STOCK MARKET LEARNING</div>
+<main class="container">
 
-  <img src="photo.png" id="profile" class="profile"
-       alt="Profile Photo">
+<div class="hero">
 
-  <label for="photoInput" class="upload">
-    📷 Upload Your Photo
-  </label>
+<div class="profile">HM</div>
 
-  <input type="file" id="photoInput" accept="image/*">
+<h1>HAJI SALMAN MEMON</h1>
 
-  <h1>HAJI SALMAN MEMON</h1>
+<p class="urdu">
+اسٹاک مارکیٹ سیکھیں، سمجھیں اور بہتر فیصلے کریں
+</p>
 
-  <p class="subtitle">
-    📊 Stock Market Learning Community
-  </p>
+<p class="intro">
+Your space for stock market learning, market insights
+and trading education. Learn the basics, understand
+charts and build your knowledge step by step.
+</p>
 
-  <!-- Replace with your Telegram group link -->
-  <a href="https://telegram.me/" target="_blank"
-     class="join" id="telegram">
-    🚀 JOIN OUR TELEGRAM GROUP
-  </a>
-
-  <ul class="features">
-    <li><span>🔥</span> Stock Market Learning</li>
-    <li><span>🎯</span> Educational Sessions</li>
-    <li><span>📘</span> Learn Trading Concepts</li>
-    <li><span>🚀</span> Join Our Community</li>
-  </ul>
-
-  <p class="disclaimer">
-    For educational purposes only. Not financial advice.
-  </p>
-
-  <div class="stats">
-    <div>
-      <strong id="views">0</strong>
-      Page Views
-    </div>
-    <div>
-      <strong id="clicks">0</strong>
-      Telegram Clicks
-    </div>
-    <div>
-      <strong id="visitors">0</strong>
-      Visits
-    </div>
-  </div>
-
-  <p class="disclaimer">
-    Demo tracking: counts are stored in this browser only.
-  </p>
+<a class="btn"
+href="https://t.me/+Au3S1ePx-4xhZDBl">
+✈ JOIN FREE TELEGRAM
+</a>
 
 </div>
 
-<script>
-// PHOTO UPLOAD AND PREVIEW
+<section>
 
-const photoInput = document.getElementById("photoInput");
-const profile = document.getElementById("profile");
+<div class="section-title">
+<h2>What You'll Learn</h2>
+<p>Learn, Analyse and Grow</p>
+</div>
 
-const savedPhoto = localStorage.getItem("profilePhoto");
+<div class="cards">
 
-if (savedPhoto) {
-  profile.src = savedPhoto;
-}
+<div class="card">
+<h3>📊 Market Analysis</h3>
+<p>
+Understand market trends, price movements
+and important market levels.
+</p>
+</div>
 
-photoInput.addEventListener("change", function() {
-  const file = this.files[0];
+<div class="card">
+<h3>📈 Technical Analysis</h3>
+<p>
+Learn chart patterns, indicators, support,
+resistance and risk management.
+</p>
+</div>
 
-  if (!file) return;
+<div class="card">
+<h3>🎓 Trading Education</h3>
+<p>
+Build your knowledge with learning-focused
+explanations and regular updates.
+</p>
+</div>
 
-  if (!file.type.startsWith("image/")) {
-    alert("Please select an image!");
-    return;
-  }
+</div>
 
-  if (file.size > 4 * 1024 * 1024) {
-    alert("Image must be under 4 MB!");
-    return;
-  }
+</section>
 
-  const reader = new FileReader();
+<div class="community">
 
-  reader.onload = function() {
-    profile.src = reader.result;
-    localStorage.setItem("profilePhoto", reader.result);
-  };
+<h2>Be Part of Our Community</h2>
 
-  reader.readAsDataURL(file);
-});
+<p>
+Join our Telegram channel for stock market
+learning and updates.
+</p>
 
+<a class="btn"
+href="https://t.me/+Au3S1ePx-4xhZDBl">
+JOIN OUR TELEGRAM CHANNEL
+</a>
 
-// BASIC TRACKING
+</div>
 
-function getCount(key) {
-  return Number(localStorage.getItem(key) || 0);
-}
+<div class="disclaimer">
+Disclaimer: This page is for educational and
+informational purposes only. Stock market
+investments are subject to market risks.
+No profit or return is guaranteed.
+</div>
 
-function setCount(key, value) {
-  localStorage.setItem(key, value);
-}
+<footer>
+© 2026 Haji Salman Memon | HSM Trading
+</footer>
 
-setCount("pageViews", getCount("pageViews") + 1);
-
-if (!sessionStorage.getItem("visited")) {
-  setCount("visitors", getCount("visitors") + 1);
-  sessionStorage.setItem("visited", "yes");
-}
-
-document.getElementById("telegram")
-.addEventListener("click", function() {
-  setCount("telegramClicks",
-    getCount("telegramClicks") + 1);
-  showStats();
-});
-
-function showStats() {
-  document.getElementById("views").innerText =
-    getCount("pageViews");
-
-  document.getElementById("clicks").innerText =
-    getCount("telegramClicks");
-
-  document.getElementById("visitors").innerText =
-    getCount("visitors");
-}
-
-showStats();
-</script>
+</main>
 
 </body>
 </html>
